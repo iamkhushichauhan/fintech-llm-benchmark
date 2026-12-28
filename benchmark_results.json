@@ -1,0 +1,12 @@
+[
+  {
+    "Model": "FinBERT (zero-shot)",
+    "Macro-F1": 0.6381,
+    "95% CI": "[0.4895, 0.7703]",
+    "p50 (ms)": 35.36,
+    "p95 (ms)": 72.1,
+    "Est. Cost / 1k req": "$0.00 (self-hosted T4)",
+    "Est. T4 Cost / 1k ($)": 0.0057,
+    "Frontier API Ref / 1k ($)": 0.027
+  }
+]
