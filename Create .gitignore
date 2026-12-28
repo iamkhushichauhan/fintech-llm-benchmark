@@ -1,0 +1,21 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Model weights, adapters & caches
+checkpoints/
+outputs/
+runs/
+*.safetensors
+*.bin
+*.pt
+*.pth
+.cache/
+huggingface/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
